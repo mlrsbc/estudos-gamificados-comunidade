@@ -1,0 +1,17 @@
+# Dependências e builds
+node_modules/
+dist/
+build/
+
+# Ambiente e segredos — NUNCA versionar valores
+.env
+.env.*
+!.env.example
+
+# Pacotes de conteúdo de clientes — nunca neste repositório público
+pacotes-clientes/
+
+# Sistema e editores
+.DS_Store
+.vscode/
+*.log
